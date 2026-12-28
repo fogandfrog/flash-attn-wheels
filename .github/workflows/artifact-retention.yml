@@ -1,0 +1,12 @@
+name: Artifact retention
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: fogandfrog/.github/.github/workflows/artifact-retention.yml@027ba8f3246a6d5d39989972e29441162b29a21b
